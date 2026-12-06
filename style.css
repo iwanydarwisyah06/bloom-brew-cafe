@@ -1,0 +1,106 @@
+
+/* BLOOM & BREW CAFE
+   GLOBAL WEBSITE DESIGN
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #F8F1E8;
+    --pink: #EBCFD0;
+    --brown: #684838;
+    --caramel: #B98768;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--brown);
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+
+.navbar {
+    background-color: var(--pink);
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--brown);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--brown);
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: var(--caramel);
+}
+
+/* GENERAL BUTTON */
+
+.btn {
+    display: inline-block;
+    background-color: var(--brown);
+    color: var(--white);
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* IMAGES */
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: var(--brown);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.footer a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+}
